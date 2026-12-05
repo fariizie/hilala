@@ -73,6 +73,35 @@ Kalau SEMUA yang berbayar dibeli: ~$517–$860+ hangus — jangan.
 
 ---
 
+## 2A. Status saat ini — apa yang bisa diikuti SEKARANG (update 6 Des 2026)
+
+### Bisa diikuti sekarang (airdrop sudah pasti + program sedang jalan)
+1. **Variational / Omni (`$VAR`)** — token TERKONFIRMASI (32% supply, TGE Q4 2026). Trading perpetuals untuk kumpul Omni Points, distribusi poin tiap Jumat. Wajib tanda tangan T&C sebelum 27 Feb 2027 00:00 UTC + minimal 1 poin.
+2. **GenLayer (`$GEN`)** — token TERKONFIRMASI, GLP Season 2 sedang jalan. Kerjakan Creator journey + misi tambahan (CoinGecko, Mochi, GenTopic, Clarke).
+3. **DECA Labs** — program Rewards resmi sedang jalan, misi gratis (follow, quote, Discord). Poin menunggu review manual maks 2 hari. Token belum diumumkan, tapi program poinnya resmi.
+
+### Whitelist WAJIB ikut (gratis, daftar sekarang supaya tidak ketinggalan)
+4. **WalletConnect AI Agents (`$WCT`)** — token sudah live. Daftar waitlist gratis, pantau inbox email untuk undangan early access.
+5. **Catalyst** — daftar waitlist gratis. Belum ada konfirmasi token, tapi WAJIB daftar supaya kebagian kalau programnya buka.
+6. **Supertake** — daftar waitlist gratis. Belum ada konfirmasi token, tapi WAJIB daftar.
+
+### Sudah selesai (tidak perlu dikerjakan lagi)
+7. **Tempo** — testnet selesai (faucet + transfer uji berhasil). Tidak ada token yang diumumkan, tunggu pengumuman saja.
+
+### Belum pasti — jangan dihitung dulu (tunggu TGE / pengumuman resmi)
+- **Polymarket (`$POLY`)** — belum ada pengumuman resmi token, snapshot, atau syarat airdrop. Trading organik boleh jalan, tapi airdropnya belum pasti.
+- **Base** — belum ada konfirmasi resmi token dari Coinbase.
+- **MetaMask (`$MASK`)** — token belum dikonfirmasi, Season 1 sudah selesai.
+- **OpenSea (`$SEA`)** — token dikonfirmasi tapi TGE resmi DITUNDA, belum ada tanggal baru.
+- **Ink (`$INK`)** — token dikonfirmasi, TGE belum ada tanggal. Jalur on-chain murah bisa jalan.
+- **Jumper (`$JUMP`)** — token dikonfirmasi, TGE Q4 2026. Loyalty Pass XP sedang jalan.
+- **fomo** — belum ada konfirmasi token maupun poin.
+
+### Skip
+- **Backpack (`$BP`)** — SUDAH TGE 23 Mar 2026, airdrop sudah lewat.
+
+---
+
 ## 3. Detail 15 proyek
 
 ### 3.1 Polymarket (`$POLY`)
