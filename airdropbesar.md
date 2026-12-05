@@ -100,6 +100,35 @@ Kalau SEMUA yang berbayar dibeli: ~$517–$860+ hangus — jangan.
 ### Skip
 - **Backpack (`$BP`)** — SUDAH TGE 23 Mar 2026, airdrop sudah lewat.
 
+### Temuan penting riset 6 Des 2026 (Antigravity, diverifikasi ulang)
+- **DECA Labs — TIDAK ADA TOKEN.** Tim DECA sendiri posting di X: *"And no token. There isn't one."* Poin DECA = utility/badge/perks saja. Jangan harap payout token besar kecuali mereka berubah sikap. Misi gratis tetap jalan, tapi ekspektasi harus diturunkan.
+- **WalletConnect (`$WCT`) — SUDAH TGE.** Token sudah live dan Season 1 claims sudah jalan. Tidak ada campaign pre-TGE aktif — turunkan prioritas.
+- **Ink — Nado BERAKHIR.** Nado (perp DEX Ink) resmi menutup program poinnya 12 Nov 2026. Jangan buang fee farming Nado. Ink Points Season 1 masih jalan via Kraken Pro + Tydro lending.
+
+---
+
+## 2B. Airdrop gede BARU dari riset 6 Des 2026 (9 proyek, belum ada di daftar 15)
+
+Riset mendalam Antigravity 6 Des 2026 menemukan 9 airdrop gede baru yang sedang jalan. **Hanya 1 yang gratis (Seismic), 8 lainnya butuh modal $100–$1.000+.** Semua diverifikasi dari situs resmi/docs/X per 6 Des 2026, tapi belum dicek ulang satu per satu sebelum eksekusi.
+
+| # | Proyek | Token/TGE | Pendanaan | Program jalan | Biaya |
+|---|---|---|---|---|---|
+| 1 | **Seismic** | Pre-TGE, token belum dikonfirmasi | $17M (a16z crypto 2x, Polychain) | Testnet publik + Discord Magnitude roles tiap Jumat | **GRATIS $0** |
+| 2 | **Arcus** (dYdX Labs + Robinhood Crypto) | Pre-TGE, Season 1 s.d. H1 2027 | Robinhood Crypto + dYdX Labs | Season 1 Points, 250k poin/minggu tiap Rabu | Bayar, $100–$1.000+, **butuh invite code**, tidak tersedia di US/UK/CA |
+| 3 | **Symbiotic** | Pre-TGE, tanpa tanggal | $34,8M (Paradigm, Pantera, Coinbase) | Core V2 Points (vault kurator aktif) | Bayar, deposit $500–$5.000+, gas ETH $5–$30 |
+| 4 | **Ostium** | Pre-TGE, Season 2 cap 25M poin | $27,8M (General Catalyst, Jump, Coinbase) | Season 2 Points, distribusi tiap Minggu; Boost Window 2x | Bayar, USDC $100–$1.000+ di Arbitrum |
+| 5 | **RISEx / RISE Chain** | Pre-TGE, Season 1 s.d. Q2 2027 | $9,2M (Galaxy, Vitalik, Stani, Sandeep) | Season 1: Ignite, 200k poin/minggu tiap Selasa | Bayar, $100–$1.000+ |
+| 6 | **BULK** | Pre-TGE, **30% supply untuk komunitas terkonfirmasi** | $8M (6th Man, Robot Ventures, Wintermute, Anatoly) | Mainnet AURA + Playoffs (mulai 5 Des 2026) | Bayar, $100–$1.000+, wallet Solana |
+| 7 | **Pacifica** | Pre-TGE, tanpa tanggal | Self-funded (ex-COO FTX, ex-Binance/Coinbase) | 10M poin/minggu, snapshot Kamis 00:00 UTC | Bayar, $100–$1.000+, wallet Solana |
+| 8 | **Meridian** (dulu Ethereal) | Pre-TGE, tanpa tanggal | Ekosistem Ethena (USDe/ENA), di Robinhood Chain | Meridian Points + turnamen Predict bulanan + vault MLP | Bayar, USDe/USDC $100–$1.000+ |
+| 9 | **Dreamcash** | Pre-TGE, Season 1 Dreamdrop | Tether (strategic lead, Feb 2026) | 150M XP/minggu tiap Kamis + rebate USDT mingguan | Bayar, $100–$1.000+, wajib aplikasi mobile (web cuma 0,5x bobot) |
+
+**Catatan Seismic (dicek Muse 6 Des 2026 04:06 WIB):** Discord aktif (server "Seismic" ada, invite valid). Faucet (faucet-2.seismicdev.net) TIDAK BISA DIJANGKAU (DNS resolve tapi HTTPS gagal) — status tidak terverifikasi. TIDAK ADA token/airdrop resmi yang dikonfirmasi (spekulatif, per airdrops.io + airdropstop.com Nov 2026: "no airdrop action is open today"). Faucet butuh peran Magnitude 5 Discord (berminggu-minggu) atau X 50+ / GitHub 10+ follower. Deploy kontrak butuh coding. Website utama kini produk fintech B2B (bukan testnet). **Kesimpulan: tidak memenuhi kriteria "benar-benar airdrop" — misi tanpa coding yang bisa langsung dikerjakan praktis hanya gabung Discord.** Menunggu keputusan pemilik.
+
+Bonus radar: **Kuru** ($13,6M dari Paradigm, live di Monad mainnet) — belum ada season poin resmi, hanya layak jejak organik ringan.
+
+**Prioritas saran (kalau mulai hari ini):** Gratis $0: Seismic + GenLayer Season 2 + Tempo. Modal pasif (tanpa trading aktif): Symbiotic vault V2, Ostium OLP, Meridian MLP. Trading perp aktif (potensi ROI tertinggi): Variational, Ostium, RISEx, Arcus (butuh invite), BULK, Pacifica, Dreamcash.
+
 ---
 
 ## 3. Detail 15 proyek
@@ -177,6 +206,7 @@ Kalau SEMUA yang berbayar dibeli: ~$517–$860+ hangus — jangan.
 
 - **Pendanaan & investor:** Diinkubasi dan didanai penuh oleh **Kraken** (salah satu bursa crypto terbesar & tertua di dunia), token dikelola **Ink Foundation** (@inkfndhq). Ethereum Layer-2 berbasis Optimism OP Stack (Superchain), mainnet sudah live dengan ekosistem DeFi nyata (lending Tydro, perp DEX Nado, bridge lintas-chain).
 - **Token & status TGE:** Token **`$INK` SUDAH DIKONFIRMASI** (total supply tetap **1 miliar `$INK`**, didistribusikan lewat Kraken Drops & insentif ekosistem). Tanggal TGE pasti belum diumumkan.
+- **Status 6 Des 2026:** **Nado (perp DEX Ink) resmi menutup program poinnya 12 Nov 2026 — JANGAN buang fee farming Nado.** Ink Points Season 1 masih jalan via Kraken Pro + Tydro lending.
 - **Hadiah / potensi:** Besar — token sudah dikonfirmasi dengan supply tetap.
 - **Langkah-langkah ikut:**
   - **Jalur A — On-chain di Ink Mainnet (lebih murah, disarankan):**
@@ -243,6 +273,7 @@ Kalau SEMUA yang berbayar dibeli: ~$517–$860+ hangus — jangan.
 
 - **Pendanaan & investor:** **~$37,5 juta – $46,5 juta** (Union Square Ventures, 1kx, Coinbase Ventures, ConsenSys, Shopify, Semantic Ventures). Infrastruktur konektivitas Web3 standar industri (700+ dompet). Produk baru **WalletConnect for Agents (MCP)** memungkinkan agen AI terhubung aman ke 700+ dompet dengan persetujuan user.
 - **Token & status TGE:** Token **`$WCT` sudah live** dan diperdagangkan publik di kisaran **$0,022–$0,028 per WCT**. Pool **50.000 `$WCT` Creator Rewards** (total pool pada harga ~$0,025 bernilai sekitar **$1.250 dibagi ke semua pemenang**).
+- **Status 6 Des 2026:** Token **SUDAH TGE**, Season 1 claims sudah jalan. Tidak ada campaign pre-TGE aktif — **turunkan prioritas**; hanya staking/penggunaan umum.
 - **Hadiah / potensi:** Menengah–Besar — akses awal produk resmi + pool 50.000 `$WCT` Creator Rewards & potensi insentif pengguna awal ekosistem WalletConnect Network.
 - **Langkah-langkah ikut (GRATIS, ~30 detik):**
   1. Buka halaman resmi https://walletconnect.com/connectivity/ai-agents.
@@ -287,6 +318,7 @@ Kalau SEMUA yang berbayar dibeli: ~$517–$860+ hangus — jangan.
 
 - **Pendanaan & investor:** **$12 juta** dari Polychain Capital, Pantera Capital, Accel, dan dao5. Jaringan komersialisasi software berbasis agen AI di ekosistem **Base** (sudah memiliki 100.000+ pendaftar & aplikasi nyata untuk brand seperti Balmain dan Crocs).
 - **Token & status TGE:** Program poin/level resmi (**Spark, Member, Builder**; Level 4 membuka akses awal fitur/aplikasi baru & peluang kuat airdrop ekosistem). **Belum ada pengumuman resmi token maupun tanggal TGE.**
+- **PERINGATAN PENTING (6 Des 2026):** Tim DECA eksplisit posting di X: *"And no token. There isn't one."* **Poin DECA = utility/badge/perks saja, BUKAN janji token.** Jangan harap payout token besar kecuali mereka berubah sikap. Misi gratis tetap jalan, tapi ekspektasi harus diturunkan.
 - **Hadiah / potensi:** Menengah–Besar — poin Rewards yang dikumpulkan lewat misi gratis.
 - **Langkah-langkah ikut (GRATIS, 100% gratis & gasless):**
   1. Daftar di https://app.decalabs.ai/join dengan email (`<EMAIL_AIRDROP>`) atau Google — login pakai *magic sign-in link* yang dikirim ke inbox email, atau OAuth Google.
