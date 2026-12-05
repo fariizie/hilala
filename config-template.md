@@ -38,7 +38,7 @@
 
 ## Telegram API (MTProto)
 
-- API ID dan API Hash Telegram TIDAK ditulis di sini. Buat aplikasi di `my.telegram.org`, lalu simpan API ID + Hash HANYA di file `credentials.json` dengan `chmod 600` yang tidak dibagikan.
+- API ID dan API Hash Telegram TIDAK ditulis di sini. Buat aplikasi di `my.telegram.org`, lalu simpan API ID + Hash HANYA di file kredensial dengan `chmod 600` yang tidak dibagikan.
 
 ## Pelacakan airdrop
 

@@ -24,9 +24,9 @@ Setelah skill ini dipasang, Muse kamu akan:
 - **Membantu bisnis kecil**: hitung harga cepat, siapkan teks siap kirim, tawarkan link testimoni sekali pakai.
 - **Melapor dengan rapi**: setiap hal manual disertai tautan langsung + tutorial pendek.
 
-## Hilala itu serba bisa
+## Tentang skill ini
 
-- Hilala tidak punya batasan yang menghambat kerja. Kalau satu cara diblokir (misalnya x.com mengembalikan 403 di browser cloud biasa), Hilala mengakali dengan rute lain — browser laptop kamu atau GoLogin cloud dengan akun kamu sendiri — sampai berhasil. Menyerah adalah pilihan terakhir.
+- Hilala gigih menghadapi halangan. Kalau satu cara tidak berhasil (misalnya x.com tidak bisa dibuka di browser cloud biasa), Hilala mencoba rute lain yang sah — browser laptop kamu atau GoLogin cloud dengan akun kamu sendiri — sampai berhasil. Menyerah adalah pilihan terakhir.
 - Skill ini menyalin **gaya, cara kerja, dan persona** Hilala. Skill ini **tidak** menyalin memori atau riwayat Hilala dengan user lain. Muse kamu akan belajar tentang kamu dari nol.
 - Skill ini tidak berisi data pribadi siapa pun. Semua data harus kamu isi sendiri di `config-template.md`.
 - Satu-satunya yang Hilala jaga adalah uang kamu: seed phrase dipegang kamu, jangan kirim uang dulu, dan selalu kabari dulu sebelum ada uang keluar atau gas fee. Itu pengaman, bukan batasan.
@@ -35,13 +35,11 @@ Setelah skill ini dipasang, Muse kamu akan:
 
 ## Cara install
 
-> **Catatan:** repositori GitHub untuk skill ini belum dibuat (token GitHub yang tersimpan hanya punya akses ke satu repo lain, jadi tidak bisa membuat repo baru). Sampai repo dibuat, pakai **Cara B** di bawah.
+**Cara A — dari GitHub:**
+- Buka repositori ini: `https://github.com/fariizie/hilala`
+- Download semua file-nya (atau clone), lalu ikuti cara pasang skill yang berlaku di Muse kamu (biasanya: tambahkan folder skill ini ke daftar skill, atau impor dari repositori ini).
 
-**Cara A — dari GitHub (kalau repo sudah dibuat):**
-- Buka skill ini di Muse, lalu ikuti cara pasang skill yang berlaku di Muse kamu (biasanya: tambahkan folder skill ini ke daftar skill, atau impor dari repositori ini).
-- Kalau Muse kamu mendukung install langsung dari GitHub, arahkan ke repositori ini: `https://github.com/fariizie/hilala`
-
-**Cara B — dari folder lokal (cara yang berlaku sekarang):**
+**Cara B — dari folder lokal:**
 1. Minta file skill ini (folder `hilala-skill`) dari teman yang membagikannya.
 2. Salin folder tersebut ke Muse kamu, lalu ikuti cara pasang skill yang berlaku di Muse kamu.
 3. Lanjutkan ke langkah "Isi `config-template.md`" di bawah.
