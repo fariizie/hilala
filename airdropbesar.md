@@ -72,7 +72,7 @@ Minta data ini ke pemilik akun. Jangan menebak-nebak, jangan pakai data orang la
 
 ---
 
-## 3. Tier S — 14 proyek (kerjakan semua, gratis)
+## 3. Tier S — 16 proyek (kerjakan semua, gratis)
 
 ### 3.1 Rialo (`$RIALO`) — $20M Pantera Capital
 
@@ -231,6 +231,33 @@ Minta data ini ke pemilik akun. Jangan menebak-nebak, jangan pakai data orang la
   4. Mainkan mini-game gratis **Sweepbird** minimal 1 ronde per hari untuk menjaga streak harian (membuka Bird Tier badges & bonus XP permanen).
 - **Biaya:** Jalur airdrop (quest + Sweepbird) **$0**. Perhatian: situs ini juga punya market prediksi berbayar (pakai USDT/SWEEP asli) — **JANGAN pasang taruhan tanpa persetujuan eksplisit pemilik.**
 
+### 3.15 Ghostdrive (`$DRIVE`) — Filecoin Foundation
+
+- **Token:** `$DRIVE` **TERKONFIRMASI** (supply 369 juta di Base, **9,63% untuk aktivitas komunitas**). Testnet aktif sejak Nov 2026, target mainnet **6 Mar 2027**.
+- **Link resmi:** https://www.ghostdrive.com | Vault: https://www.ghostdrive.com/Vault | X: https://x.com/GhostDrive
+- **Referral Fariz:** tidak ada link referral publik untuk Ghostdrive.
+- **Langkah-langkah:**
+  1. Buka https://www.ghostdrive.com/Vault, buat akun gratis lewat passkey (tanpa email).
+  2. **SIMPAN 24 kata pemulihan baik-baik** (hanya pemilik yang boleh melihat/menyimpannya) dan atur PIN browser kalau diminta.
+  3. Di Drive: buat/simpan 1 file. Di Notes: buat 1 halaman catatan.
+  4. Buka Ghost AI (WiseOffice): buat perusahaan, unduh model privat Ghost 369, rekrut agen pertama.
+  5. Buka City369: buat agen, bangun blok pertama di peta (Knowledge block).
+  6. Tautkan wallet EVM di Settings → Profile → Wallets (tanda tangan gratis saja).
+  7. Klaim faucet test DRIVE **1x per hari** (36,9 test DRIVE per klaim) dan kerjakan langkah "Langkah pertama" di Profil.
+- **Biaya:** $0 (gratis — testnet).
+
+### 3.16 Elyon Chain (`$ELN`) — 8% supply untuk airdrop
+
+- **Token:** `$ELN` **TERKONFIRMASI** (total supply 1 miliar, **8% / 80 juta ELN untuk airdrop** komunitas, sudah terdaftar di CoinGecko).
+- **Link resmi:** https://airdrop.elyon.network/ | X: https://x.com/Elyon_Chain
+- **Referral Fariz:** https://airdrop.elyon.network/r/NNEBE2D (1 referral +250 PTS, 5 referral +1.000 PTS, 10 referral +1.500 PTS)
+- **Langkah-langkah:**
+  1. Buka https://airdrop.elyon.network/r/NNEBE2D (pakai link referral Fariz), hubungkan wallet EVM (tanda tangan gratis saja).
+  2. Kerjakan kampanye yang tersedia (mis. Elyon x PandaBuck: 550 PTS).
+  3. **Kode rahasia (masukkan di kampanye "Find the Secret Code"):** kode baru diumumkan hampir tiap hari — **cek sumber airdropfinder tiap pagi untuk kode terbaru**, lalu masukkan segera. Kode yang sudah dimasukkan Fariz (6 Des 2026): **TOKENLAUNCH**, **COPYTRADE**. Kode lama yang pernah ada: FIXEDSUPPLY, SPOTMARKET, TRADINGBOT, HIDDENCOIN, COLLECTTHECOIN, AIRDROP.
+  4. Kerjakan tugas harian di situs **SETIAP HARI — jangan sampai putus:** klaim faucet ELN (+20), kirim 1 ELN ke alamat burn (+15), tweet harian (+30), komentar harian (+20), Daily X Engagement like/repost/komen (+40) + quote (+20), buka Daily Mystery Box. Delegasi 10 ELN ke validator memberi bonus mingguan otomatis.
+- **Biaya:** $0 (gratis).
+
 ---
 
 ## 4. Format pencatatan
@@ -246,4 +273,4 @@ Catat setiap proyek yang diikuti supaya tidak dobel dan mudah dicek hasilnya. Sa
 
 ---
 
-*File ini direvisi 6 Desember 2026: hanya berisi proyek yang WAJIB diikuti (3 airdrop besar + 14 Tier S), lengkap dengan tutorial dan link referral Fariz. Harga, fee, tanggal TGE, dan status program bisa berubah — selalu cek pengumuman resmi proyek sebelum mengeluarkan uang apa pun, dan jangan pernah membayar misi airdrop tanpa persetujuan eksplisit pemilik.*
+*File ini direvisi 6 Desember 2026: hanya berisi proyek yang WAJIB diikuti dan SUDAH BERHASIL diikuti Fariz (3 airdrop besar + 16 Tier S), lengkap dengan tutorial dan link referral Fariz. Harga, fee, tanggal TGE, dan status program bisa berubah — selalu cek pengumuman resmi proyek sebelum mengeluarkan uang apa pun, dan jangan pernah membayar misi airdrop tanpa persetujuan eksplisit pemilik.*
