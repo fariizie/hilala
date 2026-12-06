@@ -34,7 +34,7 @@ Minta data ini ke pemilik akun. Jangan menebak-nebak, jangan pakai data orang la
 
 ---
 
-## 2. Airdrop Besar — 3 proyek (kerjakan semua)
+## 2. Airdrop Besar — 2 proyek (kerjakan semua)
 
 ### 2.1 Variational / Omni (`$VAR`) — Prioritas #1
 
@@ -62,13 +62,6 @@ Minta data ini ke pemilik akun. Jangan menebak-nebak, jangan pakai data orang la
      - **GenTopic di Telegram: 500–5.000 CP** — gabung https://t.me/genlayer, baca pinned GenTopic yang aktif, posting opini sendiri maks 50 kata (bahasa Inggris, tanpa dash), salin link pesan Telegram, submit via Portal.
      - **Special Quest "The Road to Mainnet — Clarke": 500–10.000 CP** — baca https://x.com/GenLayer/status/2125984521577193484, buat quote post di X dengan sudut pandang sendiri + visual, submit link postingan via Portal.
 - **Biaya:** $0 (gratis).
-
-### 2.3 Jumper Exchange (`$JUMP`) — Pantau saja
-
-- **Token:** `$JUMP` **TERKONFIRMASI**, target TGE Q4 2026. **Pendanaan:** ~$52M (Multicoin, CoinFund, Coinbase Ventures, Dragonfly).
-- **Link resmi:** https://jumper.xyz/id/missions
-- **Referral Fariz:** tidak ada link referral publik untuk Jumper.
-- **Langkah:** Saat ini **TIDAK ADA misi gratis** (hanya Ondo Perps butuh trading dan Jumper Travel butuh booking hotel). **Cek halaman Missions tiap pagi** — kalau muncul misi gratis baru, langsung kerjakan.
 
 ---
 
@@ -273,4 +266,4 @@ Catat setiap proyek yang diikuti supaya tidak dobel dan mudah dicek hasilnya. Sa
 
 ---
 
-*File ini direvisi 6 Desember 2026: hanya berisi proyek yang WAJIB diikuti dan SUDAH BERHASIL diikuti Fariz (3 airdrop besar + 16 Tier S), lengkap dengan tutorial dan link referral Fariz. Harga, fee, tanggal TGE, dan status program bisa berubah — selalu cek pengumuman resmi proyek sebelum mengeluarkan uang apa pun, dan jangan pernah membayar misi airdrop tanpa persetujuan eksplisit pemilik.*
+*File ini direvisi 6 Desember 2026: hanya berisi proyek yang WAJIB diikuti dan SUDAH BERHASIL diikuti Fariz (2 airdrop besar + 16 Tier S), lengkap dengan tutorial dan link referral Fariz. Harga, fee, tanggal TGE, dan status program bisa berubah — selalu cek pengumuman resmi proyek sebelum mengeluarkan uang apa pun, dan jangan pernah membayar misi airdrop tanpa persetujuan eksplisit pemilik.*
